@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Portfolio ธนเดช ดีบุญมี ณ ชุมแพ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* โทนสี: เทาอ่อน-ขาว (slate) + สีเน้นเขียวหม่น (teal) — ค้นหา teal- ในไฟล์เพื่อเปลี่ยนสีเน้น */
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Sarabun','sans-serif'], display: ['Prompt','sans-serif'] }
+  } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  :focus-visible{outline:3px solid #0f766e;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="เมนูหลัก">
+    <a href="index.html" class="font-display font-semibold text-slate-900 text-lg">ธนเดช <span class="text-teal-700">ดีบุญมี ณ ชุมแพ</span></a>
+    <div class="hidden md:flex gap-7 text-sm font-medium ml-auto"><!-- เมนูอยู่ด้านบนขวา -->
+        <a href="index.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-slate-900 border-b-2 border-teal-700 py-1 transition-colors" aria-current="page">ผลงาน</a>
+        <a href="activities.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ติดต่อ</a>
+        </div>
+    <button id="menuBtn" class="md:hidden text-slate-800 p-2" aria-label="เปิดเมนู" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-1 text-sm font-medium">
+    <a href="index.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">หน้าแรก</a>
+    <a href="about.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="block px-4 py-3 rounded bg-slate-100 text-slate-900">ผลงาน</a>
+    <a href="activities.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">กิจกรรมและเกียรติบัตร</a>
+    <a href="contact.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ติดต่อ</a>
+    </div>
+</header>
+
+<section class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="font-display font-bold text-3xl text-slate-900">ผลงานและโครงงาน</h1>
+  <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="กรองหมวดหมู่ผลงาน">
+    <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+    <button class="filter-btn" data-filter="academic">วิชาการ</button>
+    <button class="filter-btn" data-filter="activity">กิจกรรม</button>
+    <button class="filter-btn" data-filter="creative">สร้างสรรค์</button>
+  </div>
+  <div id="grid" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <article class="proj bg-white rounded-lg overflow-hidden border border-slate-200 flex flex-col" data-cat="academic">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project-1.jpg -->
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="แผนธุรกิจคาเฟ่ลดขยะ" class="aspect-video w-full object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs text-teal-700 font-medium">วิชาการ</span>
+        <h3 class="font-display font-semibold text-slate-900 mt-1">แผนธุรกิจคาเฟ่ลดขยะ</h3>
+        <p class="text-sm mt-2 flex-1">แผนธุรกิจคาเฟ่ที่ใช้บรรจุภัณฑ์รีไซเคิลและระบบสะสมแต้มคืนแก้ว</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-slate-900 bg-teal-700 hover:bg-teal-800 px-4 py-2 rounded transition-colors"
+          data-title="แผนธุรกิจคาเฟ่ลดขยะ" data-desc="วิเคราะห์ตลาด คู่แข่ง ต้นทุน และจุดคุ้มทุนของคาเฟ่ขนาดเล็ก ใช้เงินลงทุนเริ่มต้น 250,000 บาท คาดว่าคืนทุนภายใน 18 เดือน ได้รับรางวัลชนะเลิศการประกวดแผนธุรกิจระดับโรงเรียน (ข้อมูลตัวอย่าง)" data-img="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=80" data-cat="วิชาการ">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj bg-white rounded-lg overflow-hidden border border-slate-200 flex flex-col" data-cat="academic">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project-2.jpg -->
+<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="ร้านค้าออนไลน์งานแฮนด์เมด" class="aspect-video w-full object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs text-teal-700 font-medium">วิชาการ</span>
+        <h3 class="font-display font-semibold text-slate-900 mt-1">ร้านค้าออนไลน์งานแฮนด์เมด</h3>
+        <p class="text-sm mt-2 flex-1">ร้านขายเครื่องประดับแฮนด์เมดผ่านอินสตาแกรมและ Shopee</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-slate-900 bg-teal-700 hover:bg-teal-800 px-4 py-2 rounded transition-colors"
+          data-title="ร้านค้าออนไลน์งานแฮนด์เมด" data-desc="ทดลองบริหารร้านจริง 4 เดือน ดูแลทั้งสต็อก ราคา โฆษณา และบริการหลังการขาย มียอดขายสะสมกว่า 60,000 บาท และอัตรากำไรเฉลี่ย 35% (ข้อมูลตัวอย่าง)" data-img="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1400&q=80" data-cat="วิชาการ">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj bg-white rounded-lg overflow-hidden border border-slate-200 flex flex-col" data-cat="creative">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project-3.jpg -->
+<img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=80" alt="ออกแบบแบรนด์และแพ็กเกจจิ้ง" class="aspect-video w-full object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs text-teal-700 font-medium">สร้างสรรค์</span>
+        <h3 class="font-display font-semibold text-slate-900 mt-1">ออกแบบแบรนด์และแพ็กเกจจิ้ง</h3>
+        <p class="text-sm mt-2 flex-1">สร้างโลโก้ สี และกล่องบรรจุภัณฑ์ให้ร้านขนมชุมชน</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-slate-900 bg-teal-700 hover:bg-teal-800 px-4 py-2 rounded transition-colors"
+          data-title="ออกแบบแบรนด์และแพ็กเกจจิ้ง" data-desc="สัมภาษณ์เจ้าของร้านเพื่อกำหนดตัวตนแบรนด์ ออกแบบโลโก้และกล่องด้วย Canva ช่วยให้ร้านมียอดสั่งซื้อเพิ่มขึ้นหลังเปลี่ยนแพ็กเกจจิ้ง (ข้อมูลตัวอย่าง)" data-img="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1400&q=80" data-cat="สร้างสรรค์">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj bg-white rounded-lg overflow-hidden border border-slate-200 flex flex-col" data-cat="academic">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project-4.jpg -->
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="วิเคราะห์ยอดขายด้วยข้อมูล" class="aspect-video w-full object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs text-teal-700 font-medium">วิชาการ</span>
+        <h3 class="font-display font-semibold text-slate-900 mt-1">วิเคราะห์ยอดขายด้วยข้อมูล</h3>
+        <p class="text-sm mt-2 flex-1">สรุปยอดขายและพฤติกรรมลูกค้าจากร้านออนไลน์เป็นกราฟ</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-slate-900 bg-teal-700 hover:bg-teal-800 px-4 py-2 rounded transition-colors"
+          data-title="วิเคราะห์ยอดขายด้วยข้อมูล" data-desc="ใช้ Google Sheets วิเคราะห์สินค้าขายดี ช่วงเวลาที่ลูกค้าซื้อ และต้นทุนโฆษณา เพื่อตัดสินใจเลือกสินค้าและเวลาลงโฆษณาที่คุ้มที่สุด (ข้อมูลตัวอย่าง)" data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80" data-cat="วิชาการ">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj bg-white rounded-lg overflow-hidden border border-slate-200 flex flex-col" data-cat="activity">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project-5.jpg -->
+<img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="บูธขายของงาน Business Day" class="aspect-video w-full object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs text-teal-700 font-medium">กิจกรรม</span>
+        <h3 class="font-display font-semibold text-slate-900 mt-1">บูธขายของงาน Business Day</h3>
+        <p class="text-sm mt-2 flex-1">บริหารบูธขายสินค้าในงานวันธุรกิจของโรงเรียน</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-slate-900 bg-teal-700 hover:bg-teal-800 px-4 py-2 rounded transition-colors"
+          data-title="บูธขายของงาน Business Day" data-desc="เป็นหัวหน้าทีม 6 คน วางแผนสินค้า ราคา และการจัดบูธ ขายได้กำไรสุทธิ 8,500 บาท ภายใน 2 วัน และนำกำไรบางส่วนบริจาคให้มูลนิธิ (ข้อมูลตัวอย่าง)" data-img="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1400&q=80" data-cat="กิจกรรม">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj bg-white rounded-lg overflow-hidden border border-slate-200 flex flex-col" data-cat="activity">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงาน: images/project-6.jpg -->
+<img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" alt="ประธานชมรมผู้ประกอบการรุ่นเยาว์" class="aspect-video w-full object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs text-teal-700 font-medium">กิจกรรม</span>
+        <h3 class="font-display font-semibold text-slate-900 mt-1">ประธานชมรมผู้ประกอบการรุ่นเยาว์</h3>
+        <p class="text-sm mt-2 flex-1">ดูแลชมรมสมาชิก 50 คน จัดกิจกรรมแลกเปลี่ยนกับเจ้าของธุรกิจจริง</p>
+        <button class="open-modal mt-4 self-start text-sm font-medium text-slate-900 bg-teal-700 hover:bg-teal-800 px-4 py-2 rounded transition-colors"
+          data-title="ประธานชมรมผู้ประกอบการรุ่นเยาว์" data-desc="เชิญเจ้าของธุรกิจมาเป็นวิทยากร 4 ครั้ง จัดการแข่งขัน Pitch ภายในโรงเรียน และบริหารงบประมาณกิจกรรม 25,000 บาท (ข้อมูลตัวอย่าง)" data-img="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1400&q=80" data-cat="กิจกรรม">ดูรายละเอียด</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Modal ดูรายละเอียดผลงาน (รูปใหญ่ใช้ลิงก์จาก data-img ของปุ่มในแต่ละการ์ด: เปลี่ยนเป็น images/project-X.jpg ที่ปุ่มได้เลย) -->
+<div id="modal" class="fixed inset-0 z-50 hidden bg-black/70 p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="bg-white rounded-lg max-w-3xl mx-auto mt-10 overflow-hidden">
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6">
+      <span id="mCat" class="text-xs font-medium text-teal-700"></span>
+      <h2 id="mTitle" class="font-display font-semibold text-2xl text-slate-900 mt-1"></h2>
+      <p id="mDesc" class="mt-3 leading-relaxed"></p>
+      <button id="mClose" class="mt-6 bg-teal-700 text-white px-5 py-2 rounded hover:bg-teal-800 transition-colors">ปิด</button>
+    </div>
+  </div>
+</div>
+<style>
+  .filter-btn{padding:.5rem 1.1rem;border-radius:999px;border:1px solid #cbd5e1;font-size:.9rem;color:#334155;transition:background .2s}
+  .filter-btn:hover{background:#f1f5f9}
+  .filter-btn.active{background:#0f766e;color:#fff;border-color:#0f766e}
+</style>
+
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-slate-100 text-slate-600 mt-20 border-t border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-display font-semibold text-slate-900 text-base">ธนเดช ดีบุญมี ณ ชุมแพ</p><p class="mt-2">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะการสร้างเจ้าของธุรกิจและการบริหารกิจการ<br>สาขาวิชาการเป็นเจ้าของธุรกิจ</p></div>
+    <div><p class="font-medium text-slate-900">เมนู</p><ul class="mt-2 space-y-1">
+      <li><a class="hover:text-slate-900" href="index.html">หน้าแรก</a></li><li><a class="hover:text-slate-900" href="about.html">ประวัติส่วนตัว</a></li>
+      <li><a class="hover:text-slate-900" href="projects.html">ผลงาน</a></li><li><a class="hover:text-slate-900" href="activities.html">กิจกรรมและเกียรติบัตร</a></li>
+      <li><a class="hover:text-slate-900" href="contact.html">ติดต่อ</a></li></ul></div>
+    <div><p class="font-medium text-slate-900">ติดต่อ</p><p class="mt-2">thanadech.dbm@email.com<br>081-234-5678</p></div>
+  </div>
+  <div class="border-t border-slate-200 text-center text-xs py-4">&copy; 2026 ธนเดช ดีบุญมี ณ ชุมแพ · Portfolio สำหรับ TCAS รอบ 1</div>
+</footer>
+<script>
+  // เมนูมือถือ
+  const mb=document.getElementById('menuBtn'), mm=document.getElementById('mobileMenu');
+  mb.addEventListener('click',()=>{const o=mm.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!o));});
+  // ถ้ารูปโหลดไม่ขึ้น ให้แสดงกรอบสีแทน (ไม่มีรูปแตก)
+  document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&!t.dataset.f){t.dataset.f=1;
+    t.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#e2e8f0"/><text x="50%" y="50%" text-anchor="middle" fill="#334155" font-size="28" font-family="sans-serif">รูปตัวอย่าง</text></svg>');}},true);
+
+  // กรองผลงาน
+  document.querySelectorAll('.filter-btn').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+    const f=b.dataset.filter;
+    document.querySelectorAll('.proj').forEach(c=>c.classList.toggle('hidden',f!=='all'&&c.dataset.cat!==f));
+  }));
+  // Modal
+  const modal=document.getElementById('modal');
+  document.querySelectorAll('.open-modal').forEach(b=>b.addEventListener('click',()=>{
+    mImg.src=b.dataset.img;mImg.alt=b.dataset.title;mTitle.textContent=b.dataset.title;mDesc.textContent=b.dataset.desc;mCat.textContent=b.dataset.cat;
+    modal.classList.remove('hidden');document.body.style.overflow='hidden';mClose.focus();
+  }));
+  function closeModal(){modal.classList.add('hidden');document.body.style.overflow='';}
+  mClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',e=>{if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+</script>
+</body>
+</html>

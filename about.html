@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ประวัติส่วนตัว | Portfolio ธนเดช ดีบุญมี ณ ชุมแพ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* โทนสี: เทาอ่อน-ขาว (slate) + สีเน้นเขียวหม่น (teal) — ค้นหา teal- ในไฟล์เพื่อเปลี่ยนสีเน้น */
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Sarabun','sans-serif'], display: ['Prompt','sans-serif'] }
+  } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  :focus-visible{outline:3px solid #0f766e;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="เมนูหลัก">
+    <a href="index.html" class="font-display font-semibold text-slate-900 text-lg">ธนเดช <span class="text-teal-700">ดีบุญมี ณ ชุมแพ</span></a>
+    <div class="hidden md:flex gap-7 text-sm font-medium ml-auto"><!-- เมนูอยู่ด้านบนขวา -->
+        <a href="index.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-slate-900 border-b-2 border-teal-700 py-1 transition-colors" aria-current="page">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ติดต่อ</a>
+        </div>
+    <button id="menuBtn" class="md:hidden text-slate-800 p-2" aria-label="เปิดเมนู" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-1 text-sm font-medium">
+    <a href="index.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">หน้าแรก</a>
+    <a href="about.html" class="block px-4 py-3 rounded bg-slate-100 text-slate-900">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ผลงาน</a>
+    <a href="activities.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">กิจกรรมและเกียรติบัตร</a>
+    <a href="contact.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ติดต่อ</a>
+    </div>
+</header>
+
+<section class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="font-display font-bold text-3xl text-slate-900">ประวัติส่วนตัว</h1>
+  <div class="mt-8 grid md:grid-cols-5 gap-8">
+    <div class="md:col-span-2 space-y-4">
+      <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนของคุณ: images/about-study.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80" alt="นักเรียนกำลังจดบันทึกขณะเรียน" class="aspect-square w-full object-cover rounded-lg" loading="lazy">
+      <!-- เปลี่ยนเป็นรูปถ่ายในห้องเรียน: images/about-class.jpg -->
+<img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศในห้องเรียน" class="aspect-video w-full object-cover rounded-lg" loading="lazy">
+    </div>
+    <div class="md:col-span-3">
+      <h2 class="font-display font-semibold text-xl text-slate-900">เกี่ยวกับฉัน</h2>
+      <p class="mt-3 leading-relaxed">ผมชื่อนายธนเดช ดีบุญมี ณ ชุมแพ อายุ 18 ปี สนใจการสร้างธุรกิจจากปัญหาใกล้ตัว เริ่มขายของออนไลน์ครั้งแรกตอน ม.4 และเรียนรู้เรื่องต้นทุน การตลาด และการดูแลลูกค้าจากการลงมือทำจริง จนได้ลองบริหารบูธและชมรมผู้ประกอบการของโรงเรียน</p>
+      <h2 class="font-display font-semibold text-xl text-slate-900 mt-8">ข้อมูลการศึกษา</h2>
+      <dl class="mt-3 grid grid-cols-3 gap-y-2 text-sm">
+        <dt class="font-medium">โรงเรียน</dt><dd class="col-span-2">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา กรุงเทพมหานคร</dd>
+        <dt class="font-medium">แผนการเรียน</dt><dd class="col-span-2">ศิลป์-คำนวณ (ม.4-ม.6) (ตัวอย่าง)</dd>
+        <dt class="font-medium">GPAX</dt><dd class="col-span-2"><span class="font-display font-semibold text-teal-700 text-lg">3.85</span> (ตัวอย่าง: แก้เป็นเกรดจริงของคุณ)</dd>
+        <dt class="font-medium">คณะที่สมัคร</dt><dd class="col-span-2">คณะการสร้างเจ้าของธุรกิจและการบริหารกิจการ สาขาวิชาการเป็นเจ้าของธุรกิจ</dd>
+      </dl>
+      <h2 class="font-display font-semibold text-xl text-slate-900 mt-8">Statement of Purpose</h2>
+      <blockquote class="mt-3 border-l-4 border-teal-700 pl-4 leading-relaxed">
+        ผมอยากเรียนสาขาการเป็นเจ้าของธุรกิจ เพราะเชื่อว่าธุรกิจที่ดีเริ่มจากการเข้าใจปัญหาของคนจริง ๆ จากการเปิดร้านออนไลน์และบริหารบูธในโรงเรียน ผมเรียนรู้ว่าความรู้เรื่องการเงิน การตลาด และการบริหารทีมเป็นสิ่งที่ต้องเรียนอย่างเป็นระบบ ผมตั้งเป้าสร้างธุรกิจของตัวเองที่สร้างรายได้และช่วยชุมชนไปพร้อมกัน และอยากต่อยอดความรู้ที่มหาวิทยาลัย
+      </blockquote>
+    </div>
+  </div>
+  <h2 class="font-display font-semibold text-2xl text-slate-900 mt-14">ทักษะความสามารถ</h2>
+  <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<li class="flex gap-4 p-4 rounded-lg bg-slate-50"><span class="text-3xl" aria-hidden="true">📊</span><div><p class="font-display font-medium text-slate-900">การวางแผนธุรกิจ</p><p class="text-sm">เขียนแผนธุรกิจและวิเคราะห์ SWOT, Business Model Canvas</p></div></li>
+<li class="flex gap-4 p-4 rounded-lg bg-slate-50"><span class="text-3xl" aria-hidden="true">💰</span><div><p class="font-display font-medium text-slate-900">การเงินเบื้องต้น</p><p class="text-sm">คำนวณต้นทุน กำไร และจุดคุ้มทุน</p></div></li>
+<li class="flex gap-4 p-4 rounded-lg bg-slate-50"><span class="text-3xl" aria-hidden="true">📣</span><div><p class="font-display font-medium text-slate-900">การตลาดดิจิทัล</p><p class="text-sm">ทำคอนเทนต์และโฆษณาบน Instagram และ TikTok</p></div></li>
+<li class="flex gap-4 p-4 rounded-lg bg-slate-50"><span class="text-3xl" aria-hidden="true">🤝</span><div><p class="font-display font-medium text-slate-900">ภาวะผู้นำ</p><p class="text-sm">เป็นหัวหน้าทีมกิจกรรม 3 ครั้ง</p></div></li>
+<li class="flex gap-4 p-4 rounded-lg bg-slate-50"><span class="text-3xl" aria-hidden="true">🌐</span><div><p class="font-display font-medium text-slate-900">ภาษาอังกฤษ</p><p class="text-sm">IELTS 6.5 (ตัวอย่าง)</p></div></li>
+<li class="flex gap-4 p-4 rounded-lg bg-slate-50"><span class="text-3xl" aria-hidden="true">🎤</span><div><p class="font-display font-medium text-slate-900">การนำเสนอ (Pitch)</p><p class="text-sm">นำเสนอไอเดียธุรกิจต่อหน้าคณะกรรมการ</p></div></li>
+  </ul>
+</section>
+
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-slate-100 text-slate-600 mt-20 border-t border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-display font-semibold text-slate-900 text-base">ธนเดช ดีบุญมี ณ ชุมแพ</p><p class="mt-2">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะการสร้างเจ้าของธุรกิจและการบริหารกิจการ<br>สาขาวิชาการเป็นเจ้าของธุรกิจ</p></div>
+    <div><p class="font-medium text-slate-900">เมนู</p><ul class="mt-2 space-y-1">
+      <li><a class="hover:text-slate-900" href="index.html">หน้าแรก</a></li><li><a class="hover:text-slate-900" href="about.html">ประวัติส่วนตัว</a></li>
+      <li><a class="hover:text-slate-900" href="projects.html">ผลงาน</a></li><li><a class="hover:text-slate-900" href="activities.html">กิจกรรมและเกียรติบัตร</a></li>
+      <li><a class="hover:text-slate-900" href="contact.html">ติดต่อ</a></li></ul></div>
+    <div><p class="font-medium text-slate-900">ติดต่อ</p><p class="mt-2">thanadech.dbm@email.com<br>081-234-5678</p></div>
+  </div>
+  <div class="border-t border-slate-200 text-center text-xs py-4">&copy; 2026 ธนเดช ดีบุญมี ณ ชุมแพ · Portfolio สำหรับ TCAS รอบ 1</div>
+</footer>
+<script>
+  // เมนูมือถือ
+  const mb=document.getElementById('menuBtn'), mm=document.getElementById('mobileMenu');
+  mb.addEventListener('click',()=>{const o=mm.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!o));});
+  // ถ้ารูปโหลดไม่ขึ้น ให้แสดงกรอบสีแทน (ไม่มีรูปแตก)
+  document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&!t.dataset.f){t.dataset.f=1;
+    t.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#e2e8f0"/><text x="50%" y="50%" text-anchor="middle" fill="#334155" font-size="28" font-family="sans-serif">รูปตัวอย่าง</text></svg>');}},true);
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | Portfolio ธนเดช ดีบุญมี ณ ชุมแพ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* โทนสี: เทาอ่อน-ขาว (slate) + สีเน้นเขียวหม่น (teal) — ค้นหา teal- ในไฟล์เพื่อเปลี่ยนสีเน้น */
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Sarabun','sans-serif'], display: ['Prompt','sans-serif'] }
+  } } }
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  :focus-visible{outline:3px solid #0f766e;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="เมนูหลัก">
+    <a href="index.html" class="font-display font-semibold text-slate-900 text-lg">ธนเดช <span class="text-teal-700">ดีบุญมี ณ ชุมแพ</span></a>
+    <div class="hidden md:flex gap-7 text-sm font-medium ml-auto"><!-- เมนูอยู่ด้านบนขวา -->
+        <a href="index.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">หน้าแรก</a>
+        <a href="about.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ผลงาน</a>
+        <a href="activities.html" class="text-slate-900 border-b-2 border-teal-700 py-1 transition-colors" aria-current="page">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="text-slate-500 hover:text-slate-900 border-b-2 border-transparent py-1 transition-colors">ติดต่อ</a>
+        </div>
+    <button id="menuBtn" class="md:hidden text-slate-800 p-2" aria-label="เปิดเมนู" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-1 text-sm font-medium">
+    <a href="index.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">หน้าแรก</a>
+    <a href="about.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ผลงาน</a>
+    <a href="activities.html" class="block px-4 py-3 rounded bg-slate-100 text-slate-900">กิจกรรมและเกียรติบัตร</a>
+    <a href="contact.html" class="block px-4 py-3 rounded text-slate-600 hover:bg-slate-50">ติดต่อ</a>
+    </div>
+</header>
+
+<section class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="font-display font-bold text-3xl text-slate-900">กิจกรรมและเกียรติบัตร</h1>
+  <h2 class="font-display font-semibold text-xl text-slate-900 mt-10">แกลเลอรีกิจกรรม</h2>
+  <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-1.jpg -->
+<img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" alt="ค่ายผู้ประกอบการรุ่นเยาว์ ปี 2568" class="aspect-[4/3] w-full object-cover rounded-lg" loading="lazy"><figcaption class="text-sm mt-2">ค่ายผู้ประกอบการรุ่นเยาว์ ปี 2568</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-2.jpg -->
+<img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="งานสัมมนา Startup สำหรับนักเรียน" class="aspect-[4/3] w-full object-cover rounded-lg" loading="lazy"><figcaption class="text-sm mt-2">งานสัมมนา Startup สำหรับนักเรียน</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-3.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=80" alt="จิตอาสาสอนทำบัญชีรายรับรายจ่ายให้ชุมชน" class="aspect-[4/3] w-full object-cover rounded-lg" loading="lazy"><figcaption class="text-sm mt-2">จิตอาสาสอนทำบัญชีรายรับรายจ่ายให้ชุมชน</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-4.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="ค่ายวิชาการด้านเศรษฐศาสตร์และการเงิน" class="aspect-[4/3] w-full object-cover rounded-lg" loading="lazy"><figcaption class="text-sm mt-2">ค่ายวิชาการด้านเศรษฐศาสตร์และการเงิน</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-5.jpg -->
+<img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=700&q=80" alt="ประชุมทีมก่อนงาน Business Day" class="aspect-[4/3] w-full object-cover rounded-lg" loading="lazy"><figcaption class="text-sm mt-2">ประชุมทีมก่อนงาน Business Day</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-6.jpg -->
+<img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80" alt="เวิร์กชอปนำเสนอแผนธุรกิจ" class="aspect-[4/3] w-full object-cover rounded-lg" loading="lazy"><figcaption class="text-sm mt-2">เวิร์กชอปนำเสนอแผนธุรกิจ</figcaption></figure>
+  </div>
+  <h2 class="font-display font-semibold text-xl text-slate-900 mt-14">เกียรติบัตร <span class="text-sm font-normal text-slate-500">(คลิกที่รูปเพื่อขยาย)</span></h2>
+  <div class="mt-5 grid gap-5 grid-cols-2 md:grid-cols-3">
+    <figure><button class="lb block w-full text-left" data-full="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80" data-cap="ชนะเลิศการประกวดแผนธุรกิจ ระดับโรงเรียน" aria-label="ขยายรูป ชนะเลิศการประกวดแผนธุรกิจ ระดับโรงเรียน"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/cert-1.jpg (ลิงก์ขยายภาพอยู่ที่ data-full ของปุ่มด้านบน) -->
+<img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=80" alt="ชนะเลิศการประกวดแผนธุรกิจ ระดับโรงเรียน" class="aspect-square w-full object-cover rounded-lg border border-slate-200 hover:border-teal-700 transition-colors" loading="lazy"></button><figcaption class="text-sm mt-2">ชนะเลิศการประกวดแผนธุรกิจ ระดับโรงเรียน</figcaption></figure>
+    <figure><button class="lb block w-full text-left" data-full="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=80" data-cap="รางวัลบูธขายดีเด่น Business Day" aria-label="ขยายรูป รางวัลบูธขายดีเด่น Business Day"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/cert-2.jpg (ลิงก์ขยายภาพอยู่ที่ data-full ของปุ่มด้านบน) -->
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80" alt="รางวัลบูธขายดีเด่น Business Day" class="aspect-square w-full object-cover rounded-lg border border-slate-200 hover:border-teal-700 transition-colors" loading="lazy"></button><figcaption class="text-sm mt-2">รางวัลบูธขายดีเด่น Business Day</figcaption></figure>
+    <figure><button class="lb block w-full text-left" data-full="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=1600&q=80" data-cap="ผ่านการอบรมการตลาดดิจิทัล" aria-label="ขยายรูป ผ่านการอบรมการตลาดดิจิทัล"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/cert-3.jpg (ลิงก์ขยายภาพอยู่ที่ data-full ของปุ่มด้านบน) -->
+<img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=600&q=80" alt="ผ่านการอบรมการตลาดดิจิทัล" class="aspect-square w-full object-cover rounded-lg border border-slate-200 hover:border-teal-700 transition-colors" loading="lazy"></button><figcaption class="text-sm mt-2">ผ่านการอบรมการตลาดดิจิทัล</figcaption></figure>
+    <figure><button class="lb block w-full text-left" data-full="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80" data-cap="เกียรติบัตรจิตอาสา 100 ชั่วโมง" aria-label="ขยายรูป เกียรติบัตรจิตอาสา 100 ชั่วโมง"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/cert-4.jpg (ลิงก์ขยายภาพอยู่ที่ data-full ของปุ่มด้านบน) -->
+<img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80" alt="เกียรติบัตรจิตอาสา 100 ชั่วโมง" class="aspect-square w-full object-cover rounded-lg border border-slate-200 hover:border-teal-700 transition-colors" loading="lazy"></button><figcaption class="text-sm mt-2">เกียรติบัตรจิตอาสา 100 ชั่วโมง</figcaption></figure>
+    <figure><button class="lb block w-full text-left" data-full="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=1600&q=80" data-cap="ผลสอบ IELTS (ตัวอย่าง)" aria-label="ขยายรูป ผลสอบ IELTS (ตัวอย่าง)"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/cert-5.jpg (ลิงก์ขยายภาพอยู่ที่ data-full ของปุ่มด้านบน) -->
+<img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=600&q=80" alt="ผลสอบ IELTS (ตัวอย่าง)" class="aspect-square w-full object-cover rounded-lg border border-slate-200 hover:border-teal-700 transition-colors" loading="lazy"></button><figcaption class="text-sm mt-2">ผลสอบ IELTS (ตัวอย่าง)</figcaption></figure>
+    <figure><button class="lb block w-full text-left" data-full="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1600&q=80" data-cap="เกียรติบัตรประธานชมรมผู้ประกอบการรุ่นเยาว์" aria-label="ขยายรูป เกียรติบัตรประธานชมรมผู้ประกอบการรุ่นเยาว์"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/cert-6.jpg (ลิงก์ขยายภาพอยู่ที่ data-full ของปุ่มด้านบน) -->
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt="เกียรติบัตรประธานชมรมผู้ประกอบการรุ่นเยาว์" class="aspect-square w-full object-cover rounded-lg border border-slate-200 hover:border-teal-700 transition-colors" loading="lazy"></button><figcaption class="text-sm mt-2">เกียรติบัตรประธานชมรมผู้ประกอบการรุ่นเยาว์</figcaption></figure>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/85 p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-label="ดูรูปขยาย">
+  <figure class="max-w-4xl w-full text-center">
+    <img id="lbImg" src="" alt="" class="max-h-[80vh] mx-auto rounded object-contain">
+    <figcaption id="lbCap" class="text-white mt-3"></figcaption>
+    <button id="lbClose" class="mt-4 bg-white text-slate-900 px-5 py-2 rounded font-medium">ปิด</button>
+  </figure>
+</div>
+
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-slate-100 text-slate-600 mt-20 border-t border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-display font-semibold text-slate-900 text-base">ธนเดช ดีบุญมี ณ ชุมแพ</p><p class="mt-2">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะการสร้างเจ้าของธุรกิจและการบริหารกิจการ<br>สาขาวิชาการเป็นเจ้าของธุรกิจ</p></div>
+    <div><p class="font-medium text-slate-900">เมนู</p><ul class="mt-2 space-y-1">
+      <li><a class="hover:text-slate-900" href="index.html">หน้าแรก</a></li><li><a class="hover:text-slate-900" href="about.html">ประวัติส่วนตัว</a></li>
+      <li><a class="hover:text-slate-900" href="projects.html">ผลงาน</a></li><li><a class="hover:text-slate-900" href="activities.html">กิจกรรมและเกียรติบัตร</a></li>
+      <li><a class="hover:text-slate-900" href="contact.html">ติดต่อ</a></li></ul></div>
+    <div><p class="font-medium text-slate-900">ติดต่อ</p><p class="mt-2">thanadech.dbm@email.com<br>081-234-5678</p></div>
+  </div>
+  <div class="border-t border-slate-200 text-center text-xs py-4">&copy; 2026 ธนเดช ดีบุญมี ณ ชุมแพ · Portfolio สำหรับ TCAS รอบ 1</div>
+</footer>
+<script>
+  // เมนูมือถือ
+  const mb=document.getElementById('menuBtn'), mm=document.getElementById('mobileMenu');
+  mb.addEventListener('click',()=>{const o=mm.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!o));});
+  // ถ้ารูปโหลดไม่ขึ้น ให้แสดงกรอบสีแทน (ไม่มีรูปแตก)
+  document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&!t.dataset.f){t.dataset.f=1;
+    t.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#e2e8f0"/><text x="50%" y="50%" text-anchor="middle" fill="#334155" font-size="28" font-family="sans-serif">รูปตัวอย่าง</text></svg>');}},true);
+
+  const lb=document.getElementById('lightbox');
+  document.querySelectorAll('.lb').forEach(b=>b.addEventListener('click',()=>{
+    lbImg.src=b.dataset.full;lbImg.alt=b.dataset.cap;lbCap.textContent=b.dataset.cap;
+    lb.classList.remove('hidden');document.body.style.overflow='hidden';lbClose.focus();
+  }));
+  function closeLb(){lb.classList.add('hidden');document.body.style.overflow='';}
+  lbClose.addEventListener('click',closeLb);
+  lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+</script>
+</body>
+</html>
